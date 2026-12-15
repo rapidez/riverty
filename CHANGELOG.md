@@ -1,6 +1,12 @@
 # Changelog 
 
-[Unreleased changes](https://github.com/rapidez/riverty/compare/5.1.0...5.1.0)
+[Unreleased changes](https://github.com/rapidez/riverty/compare/5.1.1...5.1.1)
+## [5.1.1](https://github.com/rapidez/riverty/releases/tag/5.1.1) - 2026-12-15
+
+### Fixed
+
+- Fix public path (#11)
+
 ## [5.1.0](https://github.com/rapidez/riverty/releases/tag/5.1.0) - 2026-11-20
 
 ### Added
